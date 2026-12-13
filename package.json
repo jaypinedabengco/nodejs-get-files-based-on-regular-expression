@@ -7,7 +7,7 @@
     "start": "nodemon src/index.js"
   },
   "dependencies": {
-    "glob": "7.1.6"
+    "glob": "14.0.6"
   },
   "devDependencies": {
     "nodemon": "1.18.4"
